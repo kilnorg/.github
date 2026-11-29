@@ -13,5 +13,5 @@ Debian-based GNU/Linux, Glaze desktop, and mobile Linux.
 
 - [Kiln GNU/Linux](https://github.com/kilnorg/kiln-gnu-linux) — Debian-based Linux distribution.
 - [GlazeDE](https://github.com/kilnorg/GlazeDE) — Rust and GTK4 Wayland desktop.
-- [Glaze Mobile](https://github.com/kilnorg/Glaze-mobile) *(Super WIP)* — Rust Linux phone shell with Windows Phone-inspired tiles and Glaze Clay colours.
-- [TilesDE](https://github.com/kilnorg/TilesDE) *(Super WIP)* — Qt6/QML Windows Phone-style phone shell for Linux.
+- [Glaze Mobile](https://github.com/kilnorg/Glaze-mobile) *(Early WIP)* — Rust Linux phone shell with Windows Phone-inspired tiles and Glaze Clay colours.
+- [TilesDE](https://github.com/kilnorg/TilesDE) *(Early WIP)* — Qt6/QML Windows Phone-style phone shell for Linux.
