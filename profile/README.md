@@ -1,7 +1,7 @@
 <div align="center">
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="../assets/taoci-lockup.svg">
-  <img src="../assets/taoci-lockup-light.svg" alt="Taoci GNU/Linux" width="440">
+  <source media="(prefers-color-scheme: dark)" srcset="../assets/taoci-logo-on-dark.svg">
+  <img src="../assets/taoci-logo.svg" alt="Taoci GNU/Linux" width="400">
 </picture>
 
 Debian-based GNU/Linux, Glaze desktop, and mobile Linux.
