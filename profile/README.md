@@ -4,7 +4,7 @@
   <img src="../assets/taoci-logo.svg" alt="Taoci GNU/Linux" width="400">
 </picture>
 
-Debian-based GNU/Linux, Glaze desktop, and mobile Linux.
+Debian-based GNU/Linux, and the Glaze desktop.
 
 [Website](https://taocilinux.org/) · [Linux distribution](https://taocilinux.org/Linux/) · [Repositories](https://github.com/orgs/taocilinux/repositories)
 
